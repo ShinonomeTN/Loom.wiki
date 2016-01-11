@@ -13,7 +13,7 @@ Loom是为了方便非Windows系统用户登陆岭南职院校园网而用Java�
 
 - 直接双击Loom文件夹里的Loom.jar
 - 进入终端，切换到Loom文件夹，输入 java -jar Loom.jar 或者./run_loom.sh 直接运行（如何进入终端请自行百度）
-- Windows下双击run_loom.bar
+- Windows下双击run_loom.bat
 
 ##连接
 
