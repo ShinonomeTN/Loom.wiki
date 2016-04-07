@@ -47,8 +47,9 @@ Loom可以设置定时触发上下线。在 设置->设置定时上下线 里，
 
 这里列出帮助所提到的用法
 
-	java -jar Loom.jar -consoleMode	
-	命令行运行Loom
+	java -jar Loom.jar -consoleMode [ip address]
+	在命令行模式下运行Loom
+		[ip address] 可选参数，使用指定的ip运行Loom，Loom会查找ip对应的网卡并使用已存在的配置文件运行。
 
 	java -jar Loom.jar -graphicMode|-consoleMode -developerMode
 	图形界面/命令行模式下以开发者模式运行Loom
